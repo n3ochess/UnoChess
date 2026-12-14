@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "UnoChess",
+    "slug": "unochess",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#1b1030",
+    "android": {
+      "package": "com.unochess.app",
+      "versionCode": 1
+    },
+    "ios": {
+      "bundleIdentifier": "com.unochess.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "name": "UnoChess",
+      "shortName": "UnoChess",
+      "backgroundColor": "#1b1030"
+    }
+  }
+}
